@@ -1,0 +1,6 @@
+{
+  "name": "Silent Productions",
+  "description": "An independent film and experimental theater production house supporting emerging directors, artists, editors, cinematographers, and crew.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
